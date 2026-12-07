@@ -19,8 +19,10 @@ Estudiante Universitario<br>Generador de contenido<br>Fan de los videojuegos y a
 
 ### ⚡ Recent Activity
 <!--RECENT_ACTIVITY:start-->
+1. ⭐ Starred [aGsx-bit/happy-birthday-ascii](https://github.com/aGsx-bit/happy-birthday-ascii)<br>
+2. ⭐ Starred [dwcminh/ascii-art](https://github.com/dwcminh/ascii-art)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update--> 
-Last Updated: Sunday, December 6th, 2026, 7:46:10 PM
+Last Updated: Monday, December 7th, 2026, 5:47:25 AM
 <!--RECENT_ACTIVITY:last_update_end-->
